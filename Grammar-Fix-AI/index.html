@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grammar Fix AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+
+        <div>
+            <h1>Grammar Fix AI</h1>
+
+            <p>
+                Fix grammar, spelling and punctuation instantly
+            </p>
+        </div>
+
+        <div class="badge">
+            LanguageTool
+        </div>
+
+    </header>
+
+
+    <main class="card">
+
+        <!-- INPUT -->
+
+        <div class="section">
+
+            <label for="inputText">
+                Enter your text
+            </label>
+
+            <textarea
+                id="inputText"
+                placeholder="Type or paste your text here..."
+            ></textarea>
+
+        </div>
+
+
+        <!-- OPTIONS -->
+
+        <div class="controls">
+
+            <select id="language">
+
+                <option value="en-US">
+                    English (US)
+                </option>
+
+                <option value="en-GB">
+                    English (UK)
+                </option>
+
+            </select>
+
+
+            <button id="fixBtn">
+                ✨ Fix Grammar
+            </button>
+
+
+            <button id="clearBtn" class="secondary">
+                Clear
+            </button>
+
+        </div>
+
+
+        <!-- STATUS -->
+
+        <div id="status" class="status"></div>
+
+
+        <!-- OUTPUT -->
+
+        <div class="section">
+
+            <label for="outputText">
+                Corrected Text
+            </label>
+
+            <textarea
+                id="outputText"
+                readonly
+                placeholder="Your corrected text will appear here..."
+            ></textarea>
+
+        </div>
+
+
+        <!-- BOTTOM -->
+
+        <div class="bottom">
+
+            <span id="wordCount">
+                0 words
+            </span>
+
+            <button id="copyBtn" class="secondary">
+                📋 Copy
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <section class="features">
+
+        <div class="feature">
+            <div class="icon">✓</div>
+
+            <h3>Grammar</h3>
+
+            <p>
+                Detect and correct grammar mistakes.
+            </p>
+        </div>
+
+
+        <div class="feature">
+            <div class="icon">Aa</div>
+
+            <h3>Spelling</h3>
+
+            <p>
+                Find common spelling mistakes.
+            </p>
+        </div>
+
+
+        <div class="feature">
+            <div class="icon">.</div>
+
+            <h3>Punctuation</h3>
+
+            <p>
+                Improve punctuation and sentence structure.
+            </p>
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            Grammar Fix AI • Powered by LanguageTool
+        </p>
+
+        
+
+    </footer>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
