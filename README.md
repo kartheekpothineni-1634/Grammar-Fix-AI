@@ -1,39 +1,59 @@
 # Grammar Fix AI
 
-A beginner-friendly AI grammar correction website using a local Ollama model.
+Grammar Fix AI is a beginner-friendly AI-powered grammar correction website that helps users improve their English writing using a locally running Ollama language model.
 
-## Features
+## Project Overview
 
-- Grammar correction
-- Spelling and punctuation correction
-- Formal rewriting
-- Simple English rewriting
-- Professional rewriting
-- No database
-- No API key
-- AI runs locally through Ollama
+The application allows users to enter text, identify grammatical mistakes, correct spelling and punctuation, and rewrite sentences in different writing styles.
+
+It uses a locally installed AI model through Ollama, without requiring paid API keys or a cloud-based AI service.
+
+## Main Features
+
+1. Grammar Correction
+2. Spelling Correction
+3. Punctuation Correction
+4. Formal Rewriting
+5. Simple English Rewriting
+6. Professional Rewriting
+7. Sentence Structure Improvement
+8. Local AI Processing
+9. No Database Required
+10. No API Key Required
+11. Beginner-Friendly Interface
+12. Privacy-Focused Processing
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Ollama
+- Gemma 3:1B
+- REST API
+- Fetch API
 
 ## Requirements
 
-- Windows/macOS/Linux
-- Ollama
-- A local Ollama model such as `gemma3:1b`
+- Windows, macOS, or Linux
+- Modern web browser
+- Ollama installed
+- Sufficient RAM and storage
+- Internet connection for initial model download
 
-## Setup
+## Installation and Setup
 
-1. Install Ollama.
-2. Open Command Prompt.
-3. Run:
+### Step 1: Install Ollama
 
-   ollama pull gemma3:1b
+Download Ollama from:
 
-4. Start Ollama if it is not already running.
-5. Open `index.html` in a browser.
+https://ollama.com/
 
-## Important
+Install it on your computer.
 
-The website sends text only to the Ollama service running on your own computer:
+### Step 2: Download the AI Model
 
-http://localhost:11434
+Open Command Prompt or Terminal and execute:
 
-No external API key is used and no database is required.
+```bash
+ollama pull gemma3:1b
